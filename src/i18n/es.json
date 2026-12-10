@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "title": "FuriousWolves — WordPress a la medida",
+    "description": "Temas y plugins de WordPress a la medida, con experiencias 3D interactivas hechas con Three.js. Más de 8 años construyendo sitios para marcas de salud, telecomunicaciones, bienes raíces y movilidad."
+  },
+  "nav": {
+    "menu": "Menú",
+    "language": "Idioma",
+    "home": "Inicio",
+    "about": "Sobre nosotros",
+    "skills": "Habilidades",
+    "projects": "Proyectos",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "credit": "nikocrow Design"
+  },
+  "marquee": {
+    "items": [
+      "WordPress",
+      "Bloques de Gutenberg",
+      "Plugins a la Medida",
+      "React",
+      "Headless WordPress",
+      "IA Agents",
+      "Python",
+      "THREE JS",
+      "Furious Wolves"
+    ]
+  },
+  "about": {
+    "title": "FuriousWolves",
+    "tagline": "WordPress a la medida, con experiencias que se recuerdan.",
+    "p1": "Diseñamos y desarrollamos temas y plugins de WordPress hechos a la medida de cada marca: rápidos, fáciles de administrar y listos para crecer. Y cuando un sitio necesita destacar, sumamos experiencias 3D interactivas con Three.js, como productos que se pueden girar, escenas animadas y secciones que hacen que la gente se quede.",
+    "p2": "Más de 8 años construyendo sitios para marcas de salud, telecomunicaciones, bienes raíces y movilidad.",
+    "logoAlt": "Logo de Furious Wolves: lobo dentro de un escudo"
+  },
+  "skills": {
+    "title": "Estas son mis fortalezas",
+    "projectName": "Barra de Tostadas",
+    "hint": "Escena 3D interactiva en Three.js · arrastra para orbitar · Ctrl + rueda para acercar",
+    "loading": "Calentando la tostadora…",
+    "error": "No se pudo cargar la escena 3D.",
+    "canvasAlt": "Escena 3D interactiva: una tostadora industrial con cinta transportadora donde pasan rebanadas de pan entre chispas azules, un haz de luz naranja y vapor",
+    "gui": {
+      "title": "Barra de Tostadas",
+      "speed": "Velocidad",
+      "pause": "Pausa",
+      "autoRotate": "Auto-rotar",
+      "exposure": "Exposición",
+      "toast": "Tostado",
+      "lights": "Intensidad luces",
+      "ambient": "Ambiente",
+      "smokeDensity": "Densidad humo",
+      "smokeGlow": "Brillo humo",
+      "particles": "Partículas",
+      "toastSmoke": "Humo al tostar",
+      "beam": "Haz de luz",
+      "beamIntensity": "Intensidad haz",
+      "beamSpot": "Luz sobre panes",
+      "color": "Color",
+      "screen": "Pantalla",
+      "screenGlow": "Brillo texto",
+      "screenColor": "Color texto"
+    },
+    "screenMessages": [
+      "Furious Wolves",
+      "WordPress a la medida",
+      "Experiencias 3D",
+      "Más de 8 años"
+    ]
+  },
+  "projects": {
+    "title": "Estos son mis resultados"
+  },
+  "perf": {
+    "title": "Velocidad que se nota. Y se mide.",
+    "lead": "Optimización de rendimiento con resultados medibles.",
+    "gaugeAlt": "Velocímetro: el tiempo de carga baja de 7 segundos a menos de 1 segundo",
+    "before": "Antes",
+    "after": "Después",
+    "holafly": {
+      "products": "productos WooCommerce",
+      "desc": "Home con más de 1000 productos: de {{before}} s de carga a menos de {{after}} s."
+    },
+    "hsg": {
+      "users": "usuarios mensuales",
+      "desc": "Un sitio que sostiene tráfico real, rápido y estable."
+    },
+    "rings": {
+      "title": "Puntaje Lighthouse",
+      "performance": "Rendimiento",
+      "accessibility": "Accesibilidad",
+      "bestPractices": "Buenas prácticas",
+      "seo": "SEO",
+      "outOf": "de 100"
+    },
+    "cta": "Auditar mi sitio"
+  }
+}

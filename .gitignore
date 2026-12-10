@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.claude/
+# Fuentes de diseño pesadas (Blender, referencias)
+diseño/

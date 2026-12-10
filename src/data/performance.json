@@ -1,0 +1,18 @@
+{
+  "ctaHref": "#contact",
+  "holafly": {
+    "products": 1000,
+    "beforeSeconds": 7,
+    "afterSeconds": 0.8,
+    "afterCapSeconds": 1
+  },
+  "homeServiceGuide": {
+    "monthlyUsers": 25000
+  },
+  "lighthouse": [
+    { "key": "performance", "value": 98 },
+    { "key": "accessibility", "value": 96 },
+    { "key": "bestPractices", "value": 100 },
+    { "key": "seo", "value": 100 }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "title": "FuriousWolves — Custom WordPress",
+    "description": "Custom WordPress themes and plugins with interactive 3D experiences built with Three.js. 8+ years building sites for healthcare, telecom, real estate, and mobility brands."
+  },
+  "nav": {
+    "menu": "Menu",
+    "language": "Language",
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "credit": "nikocrow Design"
+  },
+  "marquee": {
+    "items": [
+      "WordPress",
+      "Gutenberg Blocks",
+      "Custom Plugins",
+      "React",
+      "Headless WordPress",
+      "AI Agents",
+      "Python",
+      "THREE JS",
+      "Furious Wolves"
+    ]
+  },
+  "about": {
+    "title": "FuriousWolves",
+    "tagline": "Custom WordPress, built to be remembered.",
+    "p1": "We design and build custom WordPress themes and plugins tailored to each brand: fast, easy to manage, and ready to scale. When a site needs to stand out, we add interactive 3D experiences with Three.js: rotatable products, animated scenes, and sections that keep people on the page.",
+    "p2": "8+ years building sites for healthcare, telecom, real estate, and mobility brands.",
+    "logoAlt": "Furious Wolves logo: a wolf inside a shield"
+  },
+  "skills": {
+    "title": "These Are My Strengths",
+    "projectName": "Toast Bar",
+    "hint": "Interactive 3D scene in Three.js · drag to orbit · Ctrl + wheel to zoom",
+    "loading": "Warming up the toaster…",
+    "error": "The 3D scene could not be loaded.",
+    "canvasAlt": "Interactive 3D scene: an industrial toaster with a conveyor belt where bread slices pass through blue sparks, an orange light beam and steam",
+    "gui": {
+      "title": "Toast Bar",
+      "speed": "Speed",
+      "pause": "Pause",
+      "autoRotate": "Auto-rotate",
+      "exposure": "Exposure",
+      "toast": "Toasting",
+      "lights": "Light intensity",
+      "ambient": "Ambient",
+      "smokeDensity": "Smoke density",
+      "smokeGlow": "Smoke glow",
+      "particles": "Particles",
+      "toastSmoke": "Toast smoke",
+      "beam": "Light beam",
+      "beamIntensity": "Beam intensity",
+      "beamSpot": "Light on toast",
+      "color": "Color",
+      "screen": "Screen",
+      "screenGlow": "Text glow",
+      "screenColor": "Text color"
+    },
+    "screenMessages": [
+      "Furious Wolves",
+      "Custom WordPress",
+      "3D experiences",
+      "8+ years"
+    ]
+  },
+  "projects": {
+    "title": "These Are My Results"
+  },
+  "perf": {
+    "title": "Speed you can feel. And measure.",
+    "lead": "Performance work with measurable results.",
+    "gaugeAlt": "Speedometer: load time drops from 7 seconds to under 1 second",
+    "before": "Before",
+    "after": "After",
+    "holafly": {
+      "products": "WooCommerce products",
+      "desc": "Home page with 1000+ products: from a {{before}} s load to under {{after}} s."
+    },
+    "hsg": {
+      "users": "monthly users",
+      "desc": "A site that carries real traffic, fast and stable."
+    },
+    "rings": {
+      "title": "Lighthouse score",
+      "performance": "Performance",
+      "accessibility": "Accessibility",
+      "bestPractices": "Best practices",
+      "seo": "SEO",
+      "outOf": "out of 100"
+    },
+    "cta": "Audit my site"
+  }
+}
